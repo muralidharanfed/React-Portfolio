@@ -1,0 +1,97 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+.hd-bg{
+    
+    height: 100px;
+  
+    background:#1F2937;
+    align-items: center;
+    
+}
+.hd-logo{
+      color: #F3F4F6;
+}
+
+.w-full{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.font-bold{
+    font-size: 20px
+}
+
+.flex{
+    font-size: 20px
+}
+
+header ul li {
+    @apply px-2;
+}
+
+.bg-hero{
+    background:#F3F4F6;
+    color: #000;
+}
+.abt-bg{
+    background: #374151;
+}
+.prj-bg{
+    background: #DBEAFE;
+    color: #000
+}
+.prj{
+    align-items: center;
+}
+ .res-bg{
+    background: #6B7280;
+}
+.con-bg{
+    background:#047857 ;
+    color: #000;
+}  
+.ft-bg{
+    
+    color: #F3F4F6;
+  
+    background:#1F2937;
+   
+    
+}
+.pro-p{
+    font-weight: bold;
+} 
+.btn-bg{
+    background:#1F2937;
+}
+
+.bg-primary {
+    background: rgb(85 81 227);
+}
+
+.bg-secondary {
+    background: #2b2d77;
+}
+
+.mobile-nav {
+    @apply fixed top-10 left-0 bg-gray-800 w-full h-1/4  ;
+}
+
+.mobile-nav li {
+    @apply w-full h-full text-center border-b-2 ;
+}
+
+.project-desc {
+    @apply absolute left-0 right-0 bottom-0 top-0 bg-secondary opacity-0 duration-500 hover:opacity-100;
+}
+
+.btn {
+    @apply px-5 py-2 font-bold hover:border-2 border-white rounded;
+}
+
+html {
+    scroll-behavior: smooth;
+}
