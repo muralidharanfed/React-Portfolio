@@ -1,0 +1,17 @@
+{
+  "files": {
+    "main.css": "/React-Portfolio/static/css/main.2eb740a0.css",
+    "main.js": "/React-Portfolio/static/js/main.fad5725b.js",
+    "static/media/about.png": "/React-Portfolio/static/media/about.619ff0b319a55d0c05b1.png",
+    "static/media/hero1.png": "/React-Portfolio/static/media/hero1.f14f30c6d01a97df04f6.png",
+    "static/media/resume.png": "/React-Portfolio/static/media/resume.bc890d26f2d6105629cc.png",
+    "static/media/ecommerce-websites.jpg": "/React-Portfolio/static/media/ecommerce-websites.a5d17e54a5ffb19ff686.jpg",
+    "index.html": "/React-Portfolio/index.html",
+    "main.2eb740a0.css.map": "/React-Portfolio/static/css/main.2eb740a0.css.map",
+    "main.fad5725b.js.map": "/React-Portfolio/static/js/main.fad5725b.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.2eb740a0.css",
+    "static/js/main.fad5725b.js"
+  ]
+}
